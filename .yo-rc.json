@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "aab-spfx-featured-split-card",
+    "libraryId": "25494a7e-f857-48a4-adff-42665e2d5b4b",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "aab-spfx-featured-split-card",
+    "solutionShortDescription": "aab-spfx-featured-split-card description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

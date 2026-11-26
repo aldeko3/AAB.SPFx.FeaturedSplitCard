@@ -1,0 +1,31 @@
+define([], function() {
+  return {
+    "PropertyPaneDescription": "Txartel zatituaren konfigurazioa",
+    "BasicGroupName": "Group Name",
+    "DescriptionFieldLabel": "Description Field",
+    "AppLocalEnvironmentSharePoint": "The app is running on your local environment as SharePoint web part",
+    "AppLocalEnvironmentTeams": "The app is running on your local environment as Microsoft Teams app",
+    "AppLocalEnvironmentOffice": "The app is running on your local environment in office.com",
+    "AppLocalEnvironmentOutlook": "The app is running on your local environment in Outlook",
+    "AppSharePointEnvironment": "The app is running on SharePoint page",
+    "AppTeamsTabEnvironment": "The app is running in Microsoft Teams",
+    "AppOfficeEnvironment": "The app is running in office.com",
+    "AppOutlookEnvironment": "The app is running in Outlook",
+    "UnknownEnvironment": "The app is running in an unknown environment",
+    "LeftGroupName": "Ezkerreko blokea",
+    "LeftTagLabel": "Goiko etiketa",
+    "LeftTagDefault": "Misioa",
+    "LeftTitleLabel": "Titular nagusia",
+    "LeftDescriptionLabel": "Beheko deskribapena",
+    "ImageGroupName": "Erdiko irudia",
+    "RemoveImageButtonText": "Kendu irudia",
+    "SelectImageButtonLabel": "Hautatu irudia",
+    "ImageFieldLabel": "Irudia",
+    "RightGroupName": "Eskuineko blokea",
+    "RightTagLabel": "Goiko etiketa",
+    "RightTagDefault": "Ikuspegia",
+    "RightTitleLabel": "Titularra",
+    "RightDescriptionLabel": "Deskribapena",
+    "ImageAltText": "Irudi korporatiboa"
+  }
+});

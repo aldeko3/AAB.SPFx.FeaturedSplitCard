@@ -1,0 +1,31 @@
+define([], function() {
+  return {
+    "PropertyPaneDescription": "Featured split card configuration",
+    "BasicGroupName": "Group Name",
+    "DescriptionFieldLabel": "Description Field",
+    "AppLocalEnvironmentSharePoint": "The app is running on your local environment as SharePoint web part",
+    "AppLocalEnvironmentTeams": "The app is running on your local environment as Microsoft Teams app",
+    "AppLocalEnvironmentOffice": "The app is running on your local environment in office.com",
+    "AppLocalEnvironmentOutlook": "The app is running on your local environment in Outlook",
+    "AppSharePointEnvironment": "The app is running on SharePoint page",
+    "AppTeamsTabEnvironment": "The app is running in Microsoft Teams",
+    "AppOfficeEnvironment": "The app is running in office.com",
+    "AppOutlookEnvironment": "The app is running in Outlook",
+    "UnknownEnvironment": "The app is running in an unknown environment",
+    "LeftGroupName": "Left block",
+    "LeftTagLabel": "Top label",
+    "LeftTagDefault": "Mission",
+    "LeftTitleLabel": "Main headline",
+    "LeftDescriptionLabel": "Bottom description",
+    "ImageGroupName": "Center image",
+    "RemoveImageButtonText": "Remove image",
+    "SelectImageButtonLabel": "Select image",
+    "ImageFieldLabel": "Image",
+    "RightGroupName": "Right block",
+    "RightTagLabel": "Top label",
+    "RightTagDefault": "Vision",
+    "RightTitleLabel": "Headline",
+    "RightDescriptionLabel": "Description",
+    "ImageAltText": "Corporate image"
+  }
+});

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "featured-split-card-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/featuredSplitCard/FeaturedSplitCardWebPart.js",
+          "manifest": "./src/webparts/featuredSplitCard/FeaturedSplitCardWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "FeaturedSplitCardWebPartStrings": "lib/webparts/featuredSplitCard/loc/{locale}.js",
+    "PropertyControlStrings": "node_modules/@pnp/spfx-property-controls/lib/loc/{locale}.js"
+  }
+}

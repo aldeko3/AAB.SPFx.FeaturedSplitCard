@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "aab-spfx-featured-split-card-client-side-solution",
+    "id": "25494a7e-f857-48a4-adff-42665e2d5b4b",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "aab-spfx-featured-split-card description"
+      },
+      "longDescription": {
+        "default": "aab-spfx-featured-split-card description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "aab-spfx-featured-split-card Feature",
+        "description": "The feature that activates elements of the aab-spfx-featured-split-card solution.",
+        "id": "7710ebef-abea-4674-b750-99d138272a77",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/aab-spfx-featured-split-card.sppkg"
+  }
+}
